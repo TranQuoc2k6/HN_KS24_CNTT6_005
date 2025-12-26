@@ -1,0 +1,257 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+nav {
+    display: flex;
+    padding: 0 184px;
+    justify-content: space-between;
+    font-family: 'Inter';
+    height: 80px;
+    align-items: center;
+    background-color: #1B365D;
+}
+
+.logo-nav {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-nav img {
+    width: 48px;
+    height: 48px;
+}
+
+.logo-nav div {
+    display: flex;
+    font-weight: 700;
+    font-size: 24px;
+}
+
+.home-list {
+    display: flex;
+    gap: 32px;
+}
+
+.home-list ul {
+    display: flex;
+    gap: 32px;
+    align-items: center;
+}
+
+.home-list ul li {
+    list-style: none;
+}
+
+.home-list ul li a {
+    text-decoration: none;
+    color: #FFFFFF;
+    font-weight: 500;
+    font-size: 16px;
+}
+
+.home-list button {
+    width: 138px;
+    height: 40px;
+    color: #FFFFFF;
+    background-color: #FF6B35;
+    border-radius: 8px;
+    border: none;
+    font-weight: 600;
+    font-size: 16px
+}
+
+
+main {
+    padding: 16px 44px 50px 62px;
+    background: linear-gradient(to right, #1B365D, #1E3A8A);
+    display: flex;
+    justify-content: space-between;
+}
+
+.about-us {
+    margin-top: 17px;
+    font-family: 'Montserrat';
+    font-weight: 700;
+    font-size: 14px;
+    letter-spacing: 0.7px;
+    color: #FBBF24;
+}
+
+main h1 {
+    margin-top: 16px;
+    font-family: 'Montserrat';
+    font-weight: 900;
+    font-size: 48px;
+    line-height: 48px;
+    color: #22C55E;
+    width: 770px;
+    padding-bottom: 60px;
+}
+
+.content-main p {
+    font-family: 'Merriweather';
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 30px;
+    color: #FFFFFF;
+    width: 600px;
+}
+
+.information-main {
+    display: flex;
+    margin-top: 32px;
+}
+
+.information-main div {
+    padding-right: 24px;
+}
+
+.information-main div p {
+    width: 178px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.information-main p:nth-child(1) {
+    color: #22C55E;
+    font-family: 'Montserrat';
+    font-weight: 900;
+    font-size: 36px;
+    line-height: 100%;
+}
+
+.information-main p:nth-child(2) {
+    font-family: 'Merriweather';
+    font-weight: 400;
+    font-size: 14px;
+}
+
+.picture-main {
+    display: flex;
+    position: relative;
+}
+
+.medal {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    gap: 16px;
+    background-color: #FBBF24;
+    width: 228.375px;
+    height: 100px;
+    position: absolute;
+    bottom: 50px;
+    left: 15px;
+}
+
+.note {
+    font-family: 'Montserrat';
+    font-weight: 900;
+    font-size: 24px;
+    color: #111827;
+}
+
+.note1 {
+    font-family: 'Merriweather';
+    font-weight: 400;
+    font-size: 14px;
+    color: #374151;
+}
+
+footer {
+    padding: 80px;
+    background-color: #FF6B35;
+}
+
+footer p:nth-child(1) {
+    font-family: 'Inter';
+    font-weight: 700;
+    font-size: 36px;
+    line-height: 40px;
+    text-align: center;
+    color: #FFFFFF;
+    margin-bottom: 20px;
+}
+
+footer p:nth-child(2) {
+    font-family: 'Inter';
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 32px;
+    text-align: center;
+    color: #FFFFFF;
+    margin-bottom: 16px;
+}
+
+footer p:nth-child(3) {
+    font-family: 'Inter';
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 28px;
+    text-align: center;
+    color: #FFEDD5;
+    margin-bottom: 32px;
+}
+
+.btn-footer {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+}
+
+.btn-footer :nth-child(1) {
+    width: 194px;
+    height: 52px;
+    border: none;
+    color: #FF6B35;
+    font-family: 'Inter';
+    font-weight: 600;
+    font-size: 16px;
+    border-radius: 8px;
+}
+
+.btn-footer :nth-child(2) {
+    width: 204px;
+    height: 52px;
+    border: 2px solid #FFFFFF;
+    border-radius: 8px;
+    font-family: Inter;
+    font-weight: 600;
+    font-size: 16px;
+    color: #FFFFFF;
+    background-color: #FF6B35;
+}
+    
+@media (max-width: 516px) {
+    footer {
+        background-color: #1B5E20;
+    }
+
+    footer p:nth-child(1) {
+        font-family: 'Inter';
+        font-weight: 600;
+        font-size: 14px;
+    }
+
+    footer p:nth-child(2) {
+        font-family: 'Inter';
+        font-weight: 700;
+        font-size: 20px;
+    }
+
+    footer p:nth-child(3) {
+        font-family: 'Inter';
+        font-weight: 400;
+        font-size: 14px;
+    }
+    .btn-footer {
+        display: flex;
+        flex-direction: column;
+    }
+}
